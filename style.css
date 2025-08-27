@@ -1,0 +1,17 @@
+button{
+    padding: 10px 20px;
+    background-color: #ef9019;
+    color: white;
+    border-radius: 8px;
+    border: none;
+}
+button:hover{
+    background-color: black;
+    color: orange;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
